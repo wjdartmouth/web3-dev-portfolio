@@ -17,9 +17,11 @@
 - [x] Re-run 6 utility tests locally (passing)
 - [ ] Add wallet mock integration tests
 - [ ] Verify production build and browser wallet flows
-- [ ] Add configurable RPC providers and deployment preview
+- [x] Add configurable RPC providers (Nov 30, 2026): HTTPS or loopback HTTP, default fallback, browser-visible configuration documentation
+- [x] Run 10 local utility tests (6 existing + 4 RPC validation tests)
+- [ ] Deployment preview
 
 ## Sprint 3 candidate
-- Add mocked EIP-1193 provider tests, Playwright browser smoke tests, responsive polish and deployment documentation.
+- Add mocked EIP-1193 provider tests, Playwright browser smoke tests, responsive polish and deployment documentation. Production build remains unverified: local environment cannot resolve GitHub or install uncached dependencies.
 
 No GitHub Actions; no production funds or contracts.
