@@ -25,3 +25,14 @@
 - Add mocked EIP-1193 provider tests, Playwright browser smoke tests, responsive polish and deployment documentation. Production build remains unverified: local environment cannot resolve GitHub or install uncached dependencies.
 
 No GitHub Actions; no production funds or contracts.
+
+## December 2, 2026 — EIP-1193 mock diagnostics increment
+- [x] Add read-only EIP-1193 provider detection and response validation
+- [x] Test mock account and chain reads without requesting wallet permissions
+- [x] Test provider errors, missing providers, malformed accounts and chain IDs
+- [x] Run 8 new tests locally (all passed)
+- [ ] Integrate mock diagnostics with component-level wallet testing
+- [ ] Verify production build and browser-level flows
+- [ ] Add Playwright smoke test and deployment preview
+
+No GitHub Actions or production funds were used.
