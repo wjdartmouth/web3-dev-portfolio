@@ -36,3 +36,14 @@ No GitHub Actions; no production funds or contracts.
 - [ ] Add Playwright smoke test and deployment preview
 
 No GitHub Actions or production funds were used.
+
+## December 2, 2026 — Sprint 3: Safe wallet error UX
+- [x] Map EIP-1193 provider error codes to actionable, user-safe messages
+- [x] Replace raw wallet connection and chain-switch errors in the UI
+- [x] Add 10 unit tests for error handling, including nested errors and secret-safe fallback
+- [x] Run new tests locally: 10/10 passed (Node.js)
+- [ ] Full npm install and Next.js production build
+- [ ] Browser integration and wallet connection smoke tests
+- [ ] Playwright end-to-end coverage and deployment preview
+
+No GitHub Actions, funds, or smart-contract deployments.
