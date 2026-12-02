@@ -47,3 +47,15 @@ No GitHub Actions or production funds were used.
 - [ ] Playwright end-to-end coverage and deployment preview
 
 No GitHub Actions, funds, or smart-contract deployments.
+
+## December 2, 2026 — Sprint 4: Browser test foundation
+- [x] Add deterministic EIP-1193 mock provider for account, balance, chain switch, and rejection scenarios
+- [x] Add eight provider unit tests (8/8 passing locally with Node.js 22.16.0)
+- [x] Add opt-in Playwright browser smoke suite and local test configuration
+- [x] Add manual release verification checklist and npm test:e2e script
+- [ ] Install dependencies and run full Next.js production build
+- [ ] Execute Playwright suite in a browser
+- [ ] Add browser-injected wallet integration tests using deterministic provider
+- [ ] Verify deployed preview and responsive behavior
+
+GitHub Actions remain disabled/not configured. No production funds or contract deployments.
